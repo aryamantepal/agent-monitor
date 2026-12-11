@@ -56,7 +56,7 @@ The `⋯` button on each card acts on the session's whole process tree:
 
 ## How it works
 
-Every 2 seconds it reads the process list straight from the kernel, which costs about 0.8% of one core. Each process is assigned to the nearest agent above it in the process tree. That's how it knows a `node vitest` process belongs to your Claude session in `web`.
+Every 2 seconds it reads the process list straight from the kernel. Each process is assigned to the nearest agent above it in the process tree. That's how it knows a `node vitest` process belongs to your Claude session in `web`.
 
 - CPU is measured over each 2-second interval, not taken from `ps`, whose figure is averaged over roughly the last minute.
 - Memory is the physical footprint, the number Activity Monitor shows, not RSS.
